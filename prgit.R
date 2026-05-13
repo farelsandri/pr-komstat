@@ -8,3 +8,5 @@ sd(mtcars$cyl)
 ##tesbranch
 plot(mtcars$mpg)
 
+#tespush
+boxplot(mtcars$cyl)
