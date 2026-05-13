@@ -10,3 +10,6 @@ plot(mtcars$mpg)
 
 #tespush
 boxplot(mtcars$cyl)
+
+#tes dari git
+sum(mtcars$cyl)
